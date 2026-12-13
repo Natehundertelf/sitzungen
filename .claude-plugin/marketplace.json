@@ -1,0 +1,5 @@
+{
+  "name": "sitzungen",
+  "owner": { "name": "Natehundertelf" },
+  "plugins": [{ "name": "sitzungen", "source": "./" }]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "sitzungen",
+  "version": "0.1.0",
+  "description": "Panel mit allen Claude-Sitzungen live: läuft oder bereit, letzte Aktivität",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
